@@ -1,0 +1,122 @@
+
+.pagina {
+    width: 100%;
+    max-width: 1100px;
+    min-height: 70vh;
+    margin: 0 auto;
+    padding: 55px 40px 80px;
+}
+
+.cabecalho {
+    margin-bottom: 35px;
+}
+
+.destaque {
+    color: #8954c7;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.cabecalho h1 {
+    color: #29213a;
+    font-size: 36px;
+    margin-top: 12px;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 30px;
+    background: #fff;
+    border: 1px solid #eee8f5;
+    border-radius: 18px;
+}
+
+.foto {
+    width: 110px;
+    height: 110px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 50%;
+    background: #f1eafa;
+    color: #8954c7;
+}
+
+.foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.informacoes h2 {
+    color: #29213a;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.detalhe {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+    color: #777083;
+    font-size: 14px;
+}
+
+.detalhe svg {
+    color: #8954c7;
+}
+
+.habilidades {
+    margin-top: 30px;
+    padding: 30px;
+    background: #fff;
+    border: 1px solid #eee8f5;
+    border-radius: 18px;
+}
+
+.habilidades h2 {
+    color: #29213a;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.habilidades > p {
+    color: #777083;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.vazio,
+.mensagem {
+    color: #777083;
+    font-size: 14px;
+    padding: 20px 0;
+}
+
+@media (max-width: 600px) {
+    .pagina {
+        padding: 35px 20px 60px;
+    }
+
+    .card {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    .habilidades {
+        padding: 23px;
+    }
+}
