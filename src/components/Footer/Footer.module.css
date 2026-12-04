@@ -1,0 +1,83 @@
+.footer {
+  width: 100%;
+  background-color: #ffffff;
+  border-top: 1px solid #eae5f2;
+  padding: 45px 7% 20px;
+}
+
+.conteudo {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  padding-bottom: 35px;
+}
+
+.marca {
+  max-width: 280px;
+}
+
+.logo {
+  color: #292333;
+  font-size: 25px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #6b3dbb;
+}
+
+.marca p {
+  margin-top: 12px;
+  color: #777181;
+  font-size: 14px;
+}
+
+.links,
+.contato {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.links h3,
+.contato h3 {
+  color: #292333;
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.links a,
+.contato a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #777181;
+  font-size: 14px;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.links a:hover,
+.contato a:hover {
+  color: #6b3dbb;
+}
+
+.direitos {
+  border-top: 1px solid #eae5f2;
+  padding-top: 20px;
+  text-align: center;
+  color: #777181;
+  font-size: 12px;
+}
+
+@media (max-width: 650px) {
+  .conteudo {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .footer {
+    padding: 35px 6% 20px;
+  }
+}

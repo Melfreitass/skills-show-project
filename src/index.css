@@ -1,0 +1,58 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Poppins', sans-serif;
+  color: #292333;
+  background-color: #F8F6FF;
+
+  --roxo: #6B3DBB;
+  --roxo-escuro: #542B9B;
+  --lilas: #DCCAF5;
+  --lilas-claro: #F8F6FF;
+  --branco: #FFFFFF;
+  --texto: #292333;
+  --texto-secundario: #777181;
+  --borda: #EAE5F2;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--lilas-claro);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+ul {
+  list-style: none;
+}

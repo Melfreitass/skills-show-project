@@ -1,0 +1,21 @@
+.tag {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 10px 15px;
+  background-color: #f3effb;
+  border: 1px solid #e5daf6;
+  border-radius: 10px;
+}
+
+.nome {
+  color: #542b9b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.categoria {
+  color: #777181;
+  font-size: 11px;
+  text-transform: capitalize;
+}
