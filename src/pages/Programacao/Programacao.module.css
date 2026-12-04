@@ -1,0 +1,135 @@
+
+.pagina {
+    width: 100%;
+    max-width: 1100px;
+    min-height: 70vh;
+    margin: 0 auto;
+    padding: 55px 40px 80px;
+}
+
+.cabecalho {
+    margin-bottom: 35px;
+}
+
+.destaque {
+    color: #8954c7;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.cabecalho h1 {
+    color: #29213a;
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.cabecalho p {
+    color: #777083;
+    font-size: 16px;
+}
+
+.info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: #f0e8fa;
+    color: #8954c7;
+    border-radius: 14px;
+    margin-bottom: 30px;
+}
+
+.info div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.info strong {
+    color: #392b4d;
+    font-size: 15px;
+}
+
+.info span {
+    color: #776b86;
+    font-size: 13px;
+}
+
+.lista {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.evento {
+    display: flex;
+    gap: 25px;
+    padding: 25px;
+    background: #fff;
+    border: 1px solid #eee8f4;
+    border-radius: 15px;
+}
+
+.horario {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    min-width: 85px;
+    padding-top: 5px;
+    color: #8954c7;
+}
+
+.horario strong {
+    font-size: 16px;
+}
+
+.conteudo {
+    flex: 1;
+}
+
+.categoria {
+    display: inline-block;
+    padding: 5px 11px;
+    border-radius: 20px;
+    background: #f1eafa;
+    color: #8954c7;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.conteudo h2 {
+    color: #29213a;
+    font-size: 18px;
+    margin: 12px 0 7px;
+}
+
+.conteudo p {
+    color: #777083;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.local {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 15px;
+    color: #898194;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .pagina {
+        padding: 35px 20px 60px;
+    }
+
+    .cabecalho h1 {
+        font-size: 29px;
+    }
+
+    .evento {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
