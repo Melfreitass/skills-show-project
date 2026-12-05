@@ -224,3 +224,198 @@
         padding: 24px 20px;
     }
 }
+
+.blocoTitulo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.blocoTitulo h2 {
+    margin: 0;
+}
+
+.botaoAdicionar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 16px;
+    border: 1px solid #e5d9f2;
+    border-radius: 30px;
+    background: #fff;
+    color: #8954c7;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.botaoAdicionar:hover {
+    background: #8954c7;
+    border-color: #8954c7;
+    color: #fff;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 22px;
+    margin-bottom: 22px;
+    background: #faf7fd;
+    border: 1px solid #eee8f5;
+    border-radius: 14px;
+}
+
+.formulario label {
+    color: #393044;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 6px;
+}
+
+.formulario input[type='text'],
+.formulario select,
+.formulario textarea,
+.textareaEdicao {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid #e5deed;
+    border-radius: 10px;
+    background: #fff;
+    color: #29213a;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.formulario textarea,
+.textareaEdicao {
+    resize: vertical;
+}
+
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus,
+.textareaEdicao:focus {
+    border-color: #8954c7;
+}
+
+.formulario .checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    color: #777083;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.dica {
+    color: #888091;
+    font-size: 12px;
+}
+
+.erroAcao {
+    color: #d04444;
+    font-size: 13px;
+    margin: 4px 0 0;
+}
+
+.acoesForm {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.primario,
+.secundario {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.primario {
+    border: 1px solid #8954c7;
+    background: #8954c7;
+    color: #fff;
+}
+
+.primario:hover {
+    background: #7541b1;
+}
+
+.secundario {
+    border: 1px solid #e5d9f2;
+    background: #fff;
+    color: #655b70;
+}
+
+.secundario:hover {
+    border-color: #8954c7;
+    color: #8954c7;
+}
+
+.primario:disabled,
+.secundario:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.itemTopo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+}
+
+.itemAcoes {
+    display: flex;
+    gap: 6px;
+}
+
+.itemAcoes button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border: 1px solid #e5d9f2;
+    border-radius: 8px;
+    background: #fff;
+    color: #8954c7;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.itemAcoes button:hover {
+    background: #8954c7;
+    border-color: #8954c7;
+    color: #fff;
+}
+
+.itemAcoes .perigo {
+    color: #d04444;
+}
+
+.itemAcoes .perigo:hover {
+    background: #d04444;
+    border-color: #d04444;
+    color: #fff;
+}
+
+.itemAcoes button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
