@@ -1,8 +1,8 @@
-
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { User, Mail, Lock, GraduationCap } from 'lucide-react';
 import api from '../../services/api';
+import { avisarMudancaDeSessao } from '../../services/auth';
 import styles from './Cadastro.module.css';
 
 export default function Cadastro() {
@@ -30,14 +30,46 @@ export default function Cadastro() {
         setErro('');
         setCarregando(true);
 
+        // Limpa espaços e padroniza o e-mail (o backend também salva em minúsculas).
+        const dados = {
+            nome: formulario.nome.trim(),
+            email: formulario.email.trim().toLowerCase(),
+            senha: formulario.senha,
+            turma: formulario.turma.trim()
+        };
+
+        // 1) Cria o aluno no banco.
         try {
-            await api.post('/alunos', formulario);
-            navigate('/login');
+            await api.post('/alunos', dados);
         } catch (error) {
             console.error('Erro ao cadastrar:', error);
             setErro(
                 error.response?.data?.error ||
                 'Não foi possível realizar o cadastro.'
+            );
+            setCarregando(false);
+            return;
+        }
+
+        // 2) Entra automaticamente com a conta recém-criada.
+        try {
+            const resposta = await api.post('/alunos/login', {
+                email: dados.email,
+                senha: dados.senha
+            });
+
+            const aluno = resposta.data.data ?? resposta.data.aluno ?? resposta.data;
+            const { senha: _senha, ...alunoSemSenha } = aluno;
+
+            localStorage.setItem('aluno', JSON.stringify(alunoSemSenha));
+            avisarMudancaDeSessao();
+
+            navigate('/meu-perfil');
+        } catch (error) {
+            console.error('Conta criada, mas o login automático falhou:', error);
+            setErro(
+                'Sua conta foi criada, mas não foi possível entrar automaticamente. ' +
+                'Tente fazer login na página Entrar.'
             );
         } finally {
             setCarregando(false);
