@@ -1,0 +1,136 @@
+.pagina {
+    width: 100%;
+    max-width: 1200px;
+    min-height: 70vh;
+    margin: 0 auto;
+    padding: 55px 40px 80px;
+}
+
+
+.cabecalho {
+    margin-bottom: 35px;
+}
+
+
+.destaque {
+    color: #8954c7;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+
+.cabecalho h1 {
+    color: #29213a;
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+
+.cabecalho p {
+    color: #777083;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+.busca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #fff;
+    border: 1px solid #e9e2f1;
+    border-radius: 12px;
+    padding: 15px 18px;
+    max-width: 650px;
+    color: #8954c7;
+}
+
+
+.busca input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    color: #29213a;
+    background: transparent;
+}
+
+
+.busca input::placeholder {
+    color: #aaa3b4;
+}
+
+
+.filtros {
+    margin-top: 40px;
+}
+
+
+.filtros h3 {
+    color: #29213a;
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+
+.listaFiltros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+
+.listaFiltros button {
+    border: 1px solid #e5d9f2;
+    background: #fff;
+    color: #655b70;
+    padding: 10px 17px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+
+.listaFiltros button:hover,
+.listaFiltros button.ativo {
+    background: #8954c7;
+    border-color: #8954c7;
+    color: #fff;
+}
+
+
+.resultado {
+    margin-top: 45px;
+    padding: 30px;
+    background: #fff;
+    border: 1px solid #eee8f4;
+    border-radius: 16px;
+}
+
+
+.resultado h2 {
+    color: #29213a;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+
+.resultado p {
+    color: #888091;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+@media (max-width: 600px) {
+    .pagina {
+        padding: 35px 20px 60px;
+    }
+
+
+    .cabecalho h1 {
+        font-size: 29px;
+    }
+}
