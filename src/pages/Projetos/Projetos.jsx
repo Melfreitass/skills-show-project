@@ -3,19 +3,16 @@ import api from '../../services/api';
 import ProjectCard from '../../components/ProjectCard/ProjectCard';
 import styles from './Projetos.module.css';
 
-
 export default function Projetos() {
     const [projetos, setProjetos] = useState([]);
     const [carregando, setCarregando] = useState(true);
     const [erro, setErro] = useState('');
-
 
     useEffect(() => {
         async function buscarProjetos() {
             try {
                 const resposta = await api.get('/projetos');
                 const dados = resposta.data.projetos ?? resposta.data;
-
 
                 setProjetos(Array.isArray(dados) ? dados : []);
             } catch (error) {
@@ -26,10 +23,8 @@ export default function Projetos() {
             }
         }
 
-
         buscarProjetos();
     }, []);
-
 
     return (
         <section className={styles.pagina}>
@@ -41,7 +36,6 @@ export default function Projetos() {
                     pelos alunos.
                 </p>
             </div>
-
 
             {carregando ? (
                 <p className={styles.mensagem}>Carregando projetos...</p>
@@ -62,6 +56,5 @@ export default function Projetos() {
                 </div>
             )}
         </section>
-        
     );
 }

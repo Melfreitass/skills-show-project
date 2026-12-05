@@ -6,11 +6,9 @@
     min-height: 70vh;
 }
 
-
 .cabecalho {
     margin-bottom: 40px;
 }
-
 
 .destaque {
     color: #8954c7;
@@ -19,13 +17,11 @@
     letter-spacing: 1.5px;
 }
 
-
 .cabecalho h1 {
     color: #29213a;
     font-size: 36px;
     margin: 12px 0;
 }
-
 
 .cabecalho p {
     color: #777083;
@@ -33,13 +29,11 @@
     line-height: 1.6;
 }
 
-
 .lista {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
 }
-
 
 .mensagem {
     color: #777083;
@@ -49,26 +43,23 @@
     border-radius: 16px;
 }
 
-
 @media (max-width: 900px) {
     .lista {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
-
 @media (max-width: 600px) {
     .pagina {
         padding: 35px 20px 60px;
     }
-
 
     .cabecalho h1 {
         font-size: 29px;
     }
 
 
-    
+  
     .lista {
         grid-template-columns: 1fr;
     }
