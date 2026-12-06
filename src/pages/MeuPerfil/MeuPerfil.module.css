@@ -3,60 +3,14 @@
     max-width: 1100px;
     min-height: 70vh;
     margin: 0 auto;
-    padding: 45px 40px 80px;
+    padding: 55px 40px 80px;
 }
 
-.mensagem {
-    color: #777083;
-    text-align: center;
-    padding: 50px 20px;
-    background: #fff;
-    border-radius: 16px;
-}
-
-.aviso {
-    color: #d04444;
-    font-size: 13px;
-    margin-bottom: 20px;
-}
 
 .cabecalho {
-    display: flex;
-    align-items: center;
-    gap: 24px;
-    padding: 30px;
-    margin-bottom: 25px;
-    background: #fff;
-    border: 1px solid #eee8f5;
-    border-radius: 20px;
+    margin-bottom: 35px;
 }
 
-.foto,
-.fotoPadrao {
-    width: 96px;
-    height: 96px;
-    border-radius: 50%;
-    flex-shrink: 0;
-}
-
-.foto {
-    object-fit: cover;
-}
-
-.fotoPadrao {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: #f1e9fa;
-    color: #8954c7;
-    font-size: 30px;
-    font-weight: 700;
-}
-
-.dados {
-    flex: 1;
-    min-width: 0;
-}
 
 .destaque {
     color: #8954c7;
@@ -65,357 +19,150 @@
     letter-spacing: 1.5px;
 }
 
-.dados h1 {
+
+.cabecalho h1 {
     color: #29213a;
-    font-size: 30px;
-    margin: 8px 0 12px;
+    font-size: 36px;
+    margin: 12px 0;
 }
 
-.info {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px 22px;
-}
 
-.info span {
-    display: flex;
-    align-items: center;
-    gap: 8px;
+.cabecalho p,
+.tituloHabilidades p {
     color: #777083;
     font-size: 14px;
+    line-height: 1.6;
 }
 
-.info svg {
-    color: #8954c7;
-}
 
-.sair {
+.card {
     display: flex;
     align-items: center;
-    gap: 8px;
-    padding: 11px 18px;
-    border: 1px solid #e5d9f2;
-    border-radius: 30px;
-    background: #fff;
-    color: #8954c7;
-    font-size: 14px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: 0.2s;
-}
-
-.sair:hover {
-    background: #8954c7;
-    border-color: #8954c7;
-    color: #fff;
-}
-
-.bloco {
-    padding: 28px 30px;
-    margin-bottom: 25px;
+    gap: 25px;
+    padding: 30px;
     background: #fff;
     border: 1px solid #eee8f5;
-    border-radius: 20px;
+    border-radius: 18px;
 }
 
-.bloco h2 {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin: 0 0 20px;
-    color: #8954c7;
-    font-size: 18px;
-}
 
-.vazio {
-    color: #888091;
-    font-size: 14px;
-}
-
-.lista {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: 14px;
-}
-
-.item {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 6px;
-    padding: 18px;
-    background: #faf7fd;
-    border: 1px solid #eee8f5;
-    border-radius: 14px;
-}
-
-.item strong {
-    color: #29213a;
-    font-size: 15px;
-}
-
-.item small {
-    color: #888091;
-    font-size: 12px;
-}
-
-.item p {
-    margin: 4px 0 0;
-    color: #777083;
-    font-size: 13px;
-    line-height: 1.5;
-}
-
-.tag {
-    background: #f1e9fa;
-    color: #8954c7;
-    border-radius: 30px;
-    padding: 5px 12px;
-    font-size: 12px;
-    font-weight: 600;
-}
-
-.link {
-    color: #29213a;
-    font-size: 15px;
-    font-weight: 600;
-    text-decoration: none;
-}
-
-.link:hover {
-    color: #8954c7;
-}
-
-.detalhes {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px 18px;
-    margin-top: 6px;
-}
-
-.detalhes span {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    color: #8954c7;
-    font-size: 13px;
-    font-weight: 600;
-}
-
-@media (max-width: 700px) {
-    .pagina {
-        padding: 30px 20px 60px;
-    }
-
-    .cabecalho {
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 24px 20px;
-    }
-
-    .dados h1 {
-        font-size: 25px;
-    }
-
-    .bloco {
-        padding: 24px 20px;
-    }
-}
-
-.blocoTitulo {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    margin-bottom: 20px;
-}
-
-.blocoTitulo h2 {
-    margin: 0;
-}
-
-.botaoAdicionar {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    padding: 9px 16px;
-    border: 1px solid #e5d9f2;
-    border-radius: 30px;
-    background: #fff;
-    color: #8954c7;
-    font-size: 13px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: 0.2s;
-}
-
-.botaoAdicionar:hover {
-    background: #8954c7;
-    border-color: #8954c7;
-    color: #fff;
-}
-
-.formulario {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    padding: 22px;
-    margin-bottom: 22px;
-    background: #faf7fd;
-    border: 1px solid #eee8f5;
-    border-radius: 14px;
-}
-
-.formulario label {
-    color: #393044;
-    font-size: 13px;
-    font-weight: 600;
-    margin-top: 6px;
-}
-
-.formulario input[type='text'],
-.formulario select,
-.formulario textarea,
-.textareaEdicao {
-    width: 100%;
-    padding: 11px 14px;
-    border: 1px solid #e5deed;
-    border-radius: 10px;
-    background: #fff;
-    color: #29213a;
-    font-size: 14px;
-    font-family: inherit;
-    outline: none;
-    box-sizing: border-box;
-}
-
-.formulario textarea,
-.textareaEdicao {
-    resize: vertical;
-}
-
-.formulario input:focus,
-.formulario select:focus,
-.formulario textarea:focus,
-.textareaEdicao:focus {
-    border-color: #8954c7;
-}
-
-.formulario .checkbox {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin-top: 10px;
-    color: #777083;
-    font-weight: 400;
-    cursor: pointer;
-}
-
-.dica {
-    color: #888091;
-    font-size: 12px;
-}
-
-.erroAcao {
-    color: #d04444;
-    font-size: 13px;
-    margin: 4px 0 0;
-}
-
-.acoesForm {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 10px;
-}
-
-.primario,
-.secundario {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    padding: 10px 18px;
-    border-radius: 10px;
-    font-size: 13px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: 0.2s;
-}
-
-.primario {
-    border: 1px solid #8954c7;
-    background: #8954c7;
-    color: #fff;
-}
-
-.primario:hover {
-    background: #7541b1;
-}
-
-.secundario {
-    border: 1px solid #e5d9f2;
-    background: #fff;
-    color: #655b70;
-}
-
-.secundario:hover {
-    border-color: #8954c7;
-    color: #8954c7;
-}
-
-.primario:disabled,
-.secundario:disabled {
-    opacity: 0.6;
-    cursor: not-allowed;
-}
-
-.itemTopo {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-    width: 100%;
-}
-
-.itemAcoes {
-    display: flex;
-    gap: 6px;
-}
-
-.itemAcoes button {
+.foto {
+    width: 110px;
+    height: 110px;
+    flex-shrink: 0;
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 30px;
-    height: 30px;
-    border: 1px solid #e5d9f2;
-    border-radius: 8px;
-    background: #fff;
+    overflow: hidden;
+    border-radius: 50%;
+    background: #f1eafa;
     color: #8954c7;
-    cursor: pointer;
-    transition: 0.2s;
 }
 
-.itemAcoes button:hover {
+
+.foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.informacoes h2 {
+    color: #29213a;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+
+.detalhe {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+    color: #777083;
+    font-size: 14px;
+}
+
+
+.detalhe svg {
+    color: #8954c7;
+}
+
+
+.habilidades {
+    margin-top: 30px;
+    padding: 30px;
+    background: #fff;
+    border: 1px solid #eee8f5;
+    border-radius: 18px;
+}
+
+
+.tituloHabilidades {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+
+.tituloHabilidades h2 {
+    color: #29213a;
+    font-size: 20px;
+    margin-bottom: 7px;
+}
+
+
+.tituloHabilidades button {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 11px 16px;
+    border: none;
+    border-radius: 9px;
     background: #8954c7;
-    border-color: #8954c7;
     color: #fff;
+    font-weight: 600;
+    cursor: pointer;
 }
 
-.itemAcoes .perigo {
-    color: #d04444;
+
+.lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
 }
 
-.itemAcoes .perigo:hover {
-    background: #d04444;
-    border-color: #d04444;
-    color: #fff;
+
+.vazio,
+.mensagem {
+    color: #777083;
+    font-size: 14px;
+    padding: 20px 0;
 }
 
-.itemAcoes button:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
+
+@media (max-width: 600px) {
+    .pagina {
+        padding: 35px 20px 60px;
+    }
+
+
+    .card {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 25px;
+    }
+
+
+    .tituloHabilidades {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+
+    .habilidades {
+        padding: 23px;
+    }
 }
