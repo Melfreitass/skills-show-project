@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { UserRound, GraduationCap, Mail, Pencil, Plus } from 'lucide-react';
+import { UserRound, GraduationCap, Mail, Plus } from 'lucide-react';
 import api from '../../services/api';
 import SkillTag from '../../components/SkillTag/SkillTag';
 import styles from './MeuPerfil.module.css';
@@ -22,7 +22,7 @@ export default function MeuPerfil() {
                 setAluno(alunoSalvo);
 
 
-                const resposta = await api.get(/alunos/${alunoSalvo.id});
+                const resposta = await api.get(`/alunos/${alunoSalvo.id}`);
                 const dados = resposta.data.aluno ?? resposta.data;
 
 
@@ -61,7 +61,7 @@ export default function MeuPerfil() {
             <section className={styles.card}>
                 <div className={styles.foto}>
                     {aluno.fotoUrl ? (
-                        <img src={aluno.fotoUrl} alt={Foto de ${aluno.nome}} />
+                        <img src={aluno.fotoUrl} alt={`Foto de ${aluno.nome}`} />
                     ) : (
                         <UserRound size={45} />
                     )}
