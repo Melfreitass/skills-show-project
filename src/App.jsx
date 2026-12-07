@@ -10,6 +10,7 @@ import MeuPerfil from './pages/MeuPerfil/MeuPerfil';
 import PerfilAluno from './pages/PerfilAluno/PerfilAluno';
 import Programacao from './pages/Programacao/Programacao';
 import Avisos from './pages/Avisos/Avisos';
+import NovoProjeto from './pages/NovoProjeto/NovoProjeto';
 
 import Header from './components/Header/Header';
 import Footer from './components/Footer/Footer';
@@ -34,6 +35,8 @@ function App() {
             <Route path="/aluno/:id" element={<PerfilAluno />} />
             <Route path="/programacao" element={<Programacao />} />
             <Route path="/avisos" element={<Avisos />} />
+            <Route path="/projetos/novo" element={<NovoProjeto />} />
+            <Route path="/projetos/:id/editar" element={<NovoProjeto />} />
           </Routes>
         </main>
 
