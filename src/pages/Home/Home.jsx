@@ -1,8 +1,10 @@
+
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Lightbulb } from 'lucide-react';
+import { ArrowRight, Lightbulb, UserRound } from 'lucide-react';
 
 import api from '../../services/api';
+import { obterAluno } from '../../services/auth';
 import ProjectCard from '../../components/ProjectCard/ProjectCard';
 
 import styles from './Home.module.css';
@@ -11,6 +13,19 @@ function Home() {
   const [projetos, setProjetos] = useState([]);
   const [carregando, setCarregando] = useState(true);
   const [erro, setErro] = useState('');
+  const [aluno, setAluno] = useState(() => obterAluno());
+
+  useEffect(() => {
+    function atualizarAluno() {
+      setAluno(obterAluno());
+    }
+
+    window.addEventListener('auth-change', atualizarAluno);
+
+    return () => {
+      window.removeEventListener('auth-change', atualizarAluno);
+    };
+  }, []);
 
   useEffect(() => {
     async function buscarProjetos() {
@@ -49,14 +64,23 @@ function Home() {
           </p>
 
           <div className={styles.botoes}>
-            <Link to="/login" className={styles.botaoPrincipal}>
-              Entrar
-              <ArrowRight size={18} />
-            </Link>
+            {aluno ? (
+              <Link to="/meu-perfil" className={styles.botaoPrincipal}>
+                <UserRound size={18} />
+                Meu perfil
+              </Link>
+            ) : (
+              <>
+                <Link to="/login" className={styles.botaoPrincipal}>
+                  Entrar
+                  <ArrowRight size={18} />
+                </Link>
 
-            <Link to="/cadastro" className={styles.botaoSecundario}>
-              Criar conta
-            </Link>
+                <Link to="/cadastro" className={styles.botaoSecundario}>
+                  Criar conta
+                </Link>
+              </>
+            )}
           </div>
         </div>
 
